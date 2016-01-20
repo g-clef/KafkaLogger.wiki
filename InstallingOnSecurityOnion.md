@@ -5,6 +5,8 @@ First, the default securityonion package doesn't always include the stuff necess
 Next, you need to get and install librdkafka
 > git clone https://github.com/edenhill/librdkafka.git
 
+> cd librdkafka
+
 > ./configure
 
 > make
@@ -16,6 +18,7 @@ Next, you need a compiled bro to link the plugin against.
 > apt-get source securityonion-bro
 
 compile bro
+> cd securityonion-bro-2.4
 
 > DH_VERBOSE=1 LD_LIBRARY_PATH="/opt/pfring/lib"  LDFLAGS="-Wl,--no-as-needed -lrt" LIBS="-lrt -lnuma" ./configure --prefix=/opt/bro --with-pcap=/opt/pfring
 
@@ -23,6 +26,8 @@ compile bro
 
 Lastly, get and compile kafkalogger
 > git clone https://github.com/g-clef/KafkaLogger.git
+
+> cd KafkaLogger
 
 > ./configure --bro-dist=<insert directory of bro from above>
 
