@@ -1,5 +1,5 @@
 First, the default securityonion package doesn't always include the stuff necessary to custom-compile things. So:
-> apt-get install dkpg-dev make automake git libsasl2-2 libsasl2-dev pkg-config cmake bison flex swig python-dev libpcap-dev
+> apt-get install dpkg-dev make automake git libsasl2-2 libsasl2-dev pkg-config cmake bison flex swig python-dev libpcap-dev
 
 
 Next, you need to get and install librdkafka
